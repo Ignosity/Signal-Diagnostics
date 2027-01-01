@@ -1,0 +1,13 @@
+{
+  "productName": "Signal Diagnostics",
+  "version": "1.0.0",
+  "identifier": "local.signal.diagnostics",
+  "app": {
+    "windows": []
+  },
+  "bundle": {
+    "active": false,
+    "publisher": "Ignosity",
+    "icon": []
+  }
+}

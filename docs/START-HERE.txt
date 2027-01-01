@@ -1,0 +1,25 @@
+Signal Diagnostics 1.0.0
+Published by Ignosity
+Licensed under GNU GPL version 3
+
+1. Extract every file in this ZIP into one folder.
+2. Open signal-desktop.exe. Keep SignalDiagnostics.exe beside it.
+3. If the desktop window cannot open, run SignalDiagnostics.exe to open
+   the same dashboard in your default browser.
+4. Read the authorized-use notice before running active diagnostics.
+   Open Game Ping and choose Compare regions to start a regional survey.
+5. To get started, choose Run diagnostics on the Dashboard. The test
+   pages explain individual measurements and show sample details.
+
+For Windows 10 and 11, 64-bit. Desktop mode requires WebView2.
+Microsoft Visual C++ v14 Redistributable (x64) must be installed.
+Keep the corresponding Signal source archive with this package.
+The package is portable and unsigned.
+
+docs/USER-GUIDE.md          Setup, tools, reports, and troubleshooting
+docs/PRIVACY.md             Network requests, local storage, and cleanup
+LICENSE.txt                 GNU General Public License v3.0
+Third-party notices.txt     Notices for bundled components
+
+Open Preferences > About to review the license, notices, or copy your
+version information. Review your diagnostic reports before sharing.

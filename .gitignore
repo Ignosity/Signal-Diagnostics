@@ -1,0 +1,50 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.ruff_cache/
+
+# Node / React / Vite
+node_modules/
+dist/
+/build/*
+!/build/SignalDiagnostics.spec
+/web/app.js
+.vite/
+npm-debug.log*
+
+# Rust / Tauri Build Artifacts
+src-tauri/target/
+/src-tauri/gen/
+*.pdb
+*.exe
+*.msi
+
+# Local Databases, Captures, Exports & Logs
+*.db
+*.sqlite
+*.sqlite3
+*.pcap
+!/fixtures/sample.pcap
+*.pcapng
+*.pdf
+*.log
+
+# Secrets & Environment Variables
+.env
+.env.*
+*.key
+*.pem
+*.pfx
+*.p12
+
+# OS & Editor Junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
